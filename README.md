@@ -2,6 +2,8 @@
 
 A creative MCP server that analyzes Python code complexity and style to generate a visual "vibe" (SVG color palette) and a rich, procedural "Abstract Code Art" SVG image representing the code's structure. This allows GitHub Copilot to "see" the mood of the code and describe it creatively.
 
+![Code Synesthesia Output](screenshots/output.png)
+
 ## Features
 
 - **`analyze_code_metrics` Tool:** Calculates cyclomatic complexity, lines of code, comment ratio, and maintainability index using `radon`.
