@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "code-synesthesia": {
+      "command": "uv",
+      "args": [
+        "run",
+        "python",
+        "server.py"
+      ]
+    }
+  }
+}
